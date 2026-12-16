@@ -1,0 +1,42 @@
+[1mdiff --git a/OOPS_Concepts/Interface/Functional_Interface/MainClass1.java b/OOPS_Concepts/Interface/Functional_Interface/MainClass1.java[m
+[1mdeleted file mode 100644[m
+[1mindex b671540..0000000[m
+[1m--- a/OOPS_Concepts/Interface/Functional_Interface/MainClass1.java[m
+[1m+++ /dev/null[m
+[36m@@ -1,36 +0,0 @@[m
+[31m-interface Demo[m
+[31m-{[m
+[31m-	void m1();[m
+[31m-	void m2();[m
+[31m-}[m
+[31m-[m
+[31m-class MyDemo1 implements Demo[m
+[31m-{[m
+[31m-	public void m1(){System.out.println("m1 method of MyDemo1");}[m
+[31m-	public void m2(){System.out.println("m2 method of MyDemo1");}[m
+[31m-}[m
+[31m-[m
+[31m-class MyDemo2 implements Demo[m
+[31m-{[m
+[31m-	public void m1(){System.out.println("m1 method of MyDemo2");}[m
+[31m-	public void m2(){System.out.println("m2 method of MyDemo2");}[m
+[31m-}[m
+[31m-[m
+[31m-class MainClass1[m
+[31m-{[m
+[31m-	public static void main(String args[])[m
+[31m-	{[m
+[31m-		MyDemo1 d1 = new MyDemo1();[m
+[31m-		d1.m1();[m
+[31m-		d1.m2();[m
+[31m-[m
+[31m-		MyDemo2 d2 = new MyDemo2();[m
+[31m-		d2.m1();[m
+[31m-		d2.m2();[m
+[31m-	}[m
+[31m-}[m
+[31m-[m
+[31m-[m
+[31m-[m
+[31m-[m
+[31m-[m
